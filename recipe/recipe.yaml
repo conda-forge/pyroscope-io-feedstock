@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "1.4.0"
+  version: "2.0.0"
 
 package:
   name: pyroscope-io
@@ -9,10 +9,10 @@ package:
 
 source:
   url: https://pypi.org/packages/source/p/pyroscope-io/pyroscope_io-${{ version }}.tar.gz
-  sha256: f3d987a945a7bf79d831596f07b1aa54be8363e264cd4046e3e1118b236b7a4f
+  sha256: 5e117af899059df443ddebceee75b5b18a231087647710d369ea379eb3fae064
 
 build:
-  number: 1
+  number: 0
   script:
     - ${{ PYTHON }} -m pip install . -vv --no-deps --no-build-isolation
     - pushd rust && cargo-bundle-licenses --format yaml --output ../THIRDPARTY.yml && popd
