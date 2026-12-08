@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "2.0.0"
+  version: "2.0.1"
 
 package:
   name: pyroscope-io
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/p/pyroscope-io/pyroscope_io-${{ version }}.tar.gz
-  sha256: 5e117af899059df443ddebceee75b5b18a231087647710d369ea379eb3fae064
+  sha256: fc1aafecaef3b8062c9b1adb4dbbfc635a9960ff7aaba8874be1d97559b66806
 
 build:
   number: 0
